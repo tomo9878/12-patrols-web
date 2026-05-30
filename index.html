@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>12 Patrols</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <header>
+    <h1>⚔️ 12 Patrols</h1>
+    <div id="status">ソロ抽象戦略ゲーム</div>
+    <button id="btn-new-game">🔄 New Game</button>
+  </header>
+
+  <div id="game">
+
+    <div id="board-container">
+      <div id="board"></div>
+    </div>
+
+    <div id="sidebar">
+
+      <div id="hand-area">
+        <h3>手札</h3>
+        <div id="hand"></div>
+        <div id="deck-count"></div>
+      </div>
+
+      <div id="pool-area" class="pool-area">
+        <h3>アイテムプール</h3>
+        <div class="pool-section-label">⚄ ダイス（騎士）— クリックで変更可</div>
+        <div id="pool-dice"></div>
+        <div class="pool-section-label">■ キューブ（歩兵）</div>
+        <div id="pool-cubes"></div>
+        <div style="font-size:0.68rem;color:#504030;margin-top:6px;">
+          ※ 未使用アイテム1個消費で配置済みダイスの目を変更できます
+        </div>
+      </div>
+
+      <div id="info-area">
+        <div id="message"></div>
+      </div>
+
+      <div id="legend">
+        <strong style="color:#c0a040">要件アイコン</strong><br>
+        📦N = アイテム合計 ≥ N<br>
+        🧱N = キューブ ≥ N<br>
+        🎲N = ダイス ≥ N個<br>
+        Σ N = ダイス合計 ≥ N<br>
+        🎨N = 色の種類 ≥ N<br>
+        <br>
+        <strong style="color:#c0a040">スロット色</strong><br>
+        🟡 黄 = 今すぐ配置必須<br>
+        🟢 緑 = 要件充足<br>
+        🔴 赤 = 要件未充足
+      </div>
+
+    </div>
+  </div>
+
+  <div id="modal" class="hidden"></div>
+  <div id="card-preview" class="hidden">
+    <img id="card-preview-img" src="" alt="">
+    <div id="card-preview-name"></div>
+  </div>
+
+</div>
+
+<script src="js/cards.js"></script>
+<script src="js/validator.js"></script>
+<script src="js/gameState.js"></script>
+<script src="js/renderer.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
